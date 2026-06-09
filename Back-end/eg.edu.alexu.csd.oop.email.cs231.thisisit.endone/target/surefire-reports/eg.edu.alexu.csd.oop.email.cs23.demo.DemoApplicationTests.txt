@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: eg.edu.alexu.csd.oop.email.cs23.demo.DemoApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.867 s - in eg.edu.alexu.csd.oop.email.cs23.demo.DemoApplicationTests
